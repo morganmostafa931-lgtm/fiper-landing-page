@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-brand:       #C32828;
+  --color-brand-mid:   #A82020;
+  --color-brand-dark:  #7A1010;
+  --color-ink:         #111111;
+  --color-ink-2:       #1E1E1E;
+  --color-muted:       #666666;
+  --color-border:      #E5E5E5;
+  --color-surface:     #F5F5F5;
+  --color-wa:          #25D366;
+  --color-wa-hover:    #1EB85A;
+  --font-sans:         var(--font-cairo);
+}
+
+body {
+  background: #fff;
+  color: #111111;
+  font-family: var(--font-cairo), system-ui, sans-serif;
+}
+
+/* Pulse ring for WhatsApp CTA */
+@keyframes pulse-ring {
+  0%   { transform: scale(1);   opacity: 0.45; }
+  100% { transform: scale(1.65); opacity: 0; }
+}
+.pulse-ring {
+  animation: pulse-ring 2s ease-out infinite;
+}
+.pulse-ring-2 {
+  animation: pulse-ring 2s ease-out infinite;
+  animation-delay: 0.65s;
+}

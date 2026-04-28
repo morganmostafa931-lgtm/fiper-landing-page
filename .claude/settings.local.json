@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp \"/Users/mustafamorgan/Desktop/My Projects/fiper-mini-crm/public/logo-dark.png\" \"/Users/mustafamorgan/Desktop/My Projects/fiper-landing-page/public/logo-dark.png\")",
+      "Bash(cp \"/Users/mustafamorgan/Desktop/My Projects/fiper-mini-crm/public/logo-white.png\" \"/Users/mustafamorgan/Desktop/My Projects/fiper-landing-page/public/logo-white.png\")",
+      "Bash(cp \"/Users/mustafamorgan/Desktop/My Projects/fiper-mini-crm/branding/Copy of Fiper Logo black.png\" \"/Users/mustafamorgan/Desktop/My Projects/fiper-landing-page/public/logo-stacked-dark.png\")",
+      "Bash(cp \"/Users/mustafamorgan/Desktop/My Projects/fiper-mini-crm/branding/Copy of Fiper Logo white.png\" \"/Users/mustafamorgan/Desktop/My Projects/fiper-landing-page/public/logo-stacked-white.png\")",
+      "Bash(sips -g pixelWidth -g pixelHeight logo-dark.png logo-white.png logo-stacked-dark.png logo-stacked-white.png)",
+      "Bash(convert --version)",
+      "Bash(sips --trimWhitespace public/logo-dark.png --out /tmp/logo-dark-trim.png)",
+      "Bash(sips -g pixelWidth -g pixelHeight /tmp/logo-dark-trim.png)",
+      "Bash(npm run *)"
+    ]
+  }
+}
